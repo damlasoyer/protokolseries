@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROTOKOL 001: Seoul — Strange Flesh</title>
+<meta name="description" content="PROTOKOL 001: Seoul — Strange Flesh. A touring exhibition series by FFK collective. heuk_gisa, Seongsu, 9–13 June 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bone: #fafafa;
+    --ink: #0a0a0a;
+    --muted: #6b6b6b;
+    --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    --serif: 'Fraunces', Georgia, serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bone);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+
+  .page {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 48px 96px;
+  }
+
+  /* Logo */
+  .logo {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    display: block;
+    margin: 0 0 20px;
+  }
+
+  .logo svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Title block */
+  .title {
+    font-family: var(--mono);
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+
+  .dates {
+    font-family: var(--mono);
+    font-size: 15px;
+    margin: 0 0 4px;
+  }
+
+  .credits {
+    font-family: var(--mono);
+    font-size: 15px;
+    margin: 0 0 48px;
+  }
+
+  /* Section spacing */
+  section {
+    margin-bottom: 48px;
+  }
+
+  section:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    display: block;
+  }
+
+  /* Body prose */
+  p {
+    font-family: var(--mono);
+    margin: 0 0 16px;
+    max-width: 60ch;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  .three-protocols {
+    margin: 24px 0;
+  }
+
+  .three-protocols p {
+    margin-bottom: 8px;
+  }
+
+  /* Links */
+  a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 1px;
+  }
+
+  a:hover {
+    color: var(--muted);
+    border-bottom-color: var(--muted);
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid var(--ink);
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  footer a {
+    color: var(--muted);
+    border-bottom-color: var(--muted);
+  }
+
+  /* Mobile */
+  @media (max-width: 640px) {
+    html, body { font-size: 14px; }
+    .page { padding: 48px 24px 64px; }
+    .title { font-size: 20px; }
+    .logo { max-width: 340px; margin-bottom: 16px; }
+    section { margin-bottom: 36px; }
+    .credits { margin-bottom: 36px; }
+    footer { margin-top: 56px; flex-direction: column; gap: 8px; }
+    .watermark { opacity: 0.14; }
+  }
+
+  @media (max-width: 380px) {
+    .title { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true"></div>
+
+<main class="page">
+
+  <img src="logo.svg" alt="PROTOKOL" class="logo">
+
+  <h1 class="title">PROTOKOL 001: Seoul</h1>
+  <p class="dates">9–13 June 2026</p>
+  <p class="credits">FFK &mdash; chung gae chun . damla soyer . yun paik</p>
+
+  <section>
+    <span class="section-label">— Strange Flesh</span>
+    <p>Seoul runs on procedure. Surgical, dermatological, biotechnical, algorithmic, behavioral &mdash; sets of steps that take a body, an image, or a gesture as input and return something handled. The procedures are rarely visible. They are the substrate the city executes on.</p>
+    <p>PROTOKOL 001 stages three of them.</p>
+    <div class="three-protocols">
+      <p>One operates on the face as a compositional problem with a solution.</p>
+      <p>One operates on the body as substrate for non-human reproduction.</p>
+      <p>One operates on intimacy as a sequence of approach without contact.</p>
+    </div>
+  </section>
+
+  <section>
+    <span class="section-label">— About the series</span>
+    <p>PROTOKOL is a touring exhibition series that asks what unspoken procedure a city runs on the people inside it. Each edition takes a number, a city, and a subject. The format is portable. The subject changes with the city.</p>
+    <p>A protocol is the script a system runs on a body. It is the procedure by which something gets handled, repeated until it becomes invisible. PROTOKOL surfaces these procedures by staging them. The series does not critique its subject from the outside. It runs the protocol, and lets what surfaces be the work.</p>
+    <p>PROTOKOL 001: Seoul examines the body. PROTOKOL 002 is in development for Istanbul. Each edition is conceived with artists working with the city it inhabits.</p>
+    <p>The series is open-ended.</p>
+  </section>
+
+  <section>
+    <span class="section-label">— Visit</span>
+    <p>heuk_gisa &mdash; 흑기사<br>
+    성동구 성덕정19길 22, 서울<br>
+    22 Seongdeokjeong 19-gil, Seongdong-gu, Seoul</p>
+    <p>Opening reception &mdash; Tuesday 9 June, 6–9pm<br>
+    Wed 10 &ndash; Sat 13 June &mdash; 12–7pm<br>
+    Free admission</p>
+  </section>
+
+  <footer>
+    <span>© 2026 PROTOKOL / FFK</span>
+    <span>
+      <a href="https://instagram.com/protokolseries" target="_blank" rel="noopener">@protokolseries</a>
+      &nbsp;&nbsp;
+      <a href="mailto:studio@damlasoyer.com">press</a>
+    </span>
+  </footer>
+
+</main>
+
+</body>
+</html>
